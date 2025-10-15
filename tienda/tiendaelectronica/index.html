@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AOELECTRONIX</title>
+   <link rel="icon" type="image/png" href="logo.png" /> 
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header>
+     
+    <h1>AOELECTRONIX</h1>
+
+    <nav>
+      <ul>
+        <li><a href="#" onclick="showSection('inicio-seccion'); return false;">Inicio</a></li>
+        <li><a href="#componentes-seccion" onclick="showSection('componentes-seccion'); return false;">Componentes</a></li> 
+        <li><a href="#" onclick="showSection('ofertas-seccion'); return false;">Ofertas</a></li>
+        <li><a href="#" onclick="showSection('contacto-seccion'); return false;">Contacto</a></li>
+        <li><a href="#" onclick="showSection('servicios-seccion'); return false;">Servicios</a></li>
+        <li><a href="#" onclick="showSection('carrito-seccion'); return false;">Mi Carrito
+        <span id="cart-badge" class="badge hidden-badge">0</span>
+          </a></li> 
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio-seccion" class="visible-section">
+    <h1>¡Hola, Creador@ Unillanista! 👋</h1>
+    <p>
+        <strong>Bienvenid@ a AOELECTRONIX</strong>, tu aliado perfecto para todos los proyectos de electrónica. Olvídate de buscar por toda la ciudad; aquí tienes todos los <strong>componentes que necesitas</strong> ¡pensados especialmente para la comunidad de la Unillanos!
+    </p>
+    <p>
+        <strong>¿Cómo empezar?</strong> ¡Súper fácil! <strong>Selecciona tus componentes</strong>, coordina la entrega sin complicaciones y dedícale más tiempo a crear.
+    </p>
+    <p>
+        👉 Haz <strong>clic en "Componentes"</strong>  para descubrir todo lo que tenemos.
+    </p>
+</section>
+
+    <section class="productos hidden" id="componentes-seccion">  
+      
+      <article class="producto">
+        <img src="Jp.jpg" alt="jumpers" />
+        <h2>Jumpers</h2>
+        <p>Jumpers variados, macho-hembra, macho-macho, hembra-hembra, pack de 40 unidades o al detal.</p>
+        <p class="precio">$10.000</p>
+        <button class="select-btn" data-nombre="jumpers" data-precio="10000">Seleccionar</button>
+      </article>
+      
+      <article class="producto">
+        <img src="diodos.jpg" alt="diodos" />
+        <h2>Diodos</h2>
+        <p>Diodos variados para diferentes aplicaciones, silicio, germanio, zener, etc.</p>
+        <p class="precio">$200</p>
+        <button class="select-btn" data-nombre="Diodos" data-precio="200">Seleccionar</button>
+      </article>
+
+      <article class="producto">
+        <img src="XR.jpg" alt="Circuito integrado XR2206" />
+        <h2>Circuito integrado XR2206</h2>
+        <p>Integrado XR2206 Texas Instrument 16 terminales (generador de señales).</p>
+        <p class="precio">$15.000</p>
+        <button class="select-btn" data-nombre="Circuito integrado XR2206" data-precio="12000">Seleccionar</button>
+      </article>
+
+      <article class="producto">
+        <img src="22A.jpg" alt="Transistores NPN & PNP" />
+        <h2>Transistores NPN & PNP</h2>
+        <p>Transistores NPN, PNP, mosfet, etc.</p>
+        <p class="precio">$12.000</p>
+        <button class="select-btn" data-nombre="Transistores NPN & PNP" data-precio="12000">Seleccionar</button>
+      </article>
+
+      <article class="producto">
+        <img src="741.jpg" alt="Amplificador operacional UA741CP" />
+        <h2>Amplificador operacional UA741CP</h2>
+        <p>Paquete de 6 unidades a tan solo</p>
+        <p class="precio">$10.000</p>
+        <button class="select-btn" data-nombre="Amplificador operacional UA741CP (x6)" data-precio="10000">Seleccionar</button>
+      </article>
+        
+      <article class="producto">
+        <img src="T81.jpg" alt="Amplificador Operacional TL081" />
+        <h2>Amplificador Operacional TL081</h2>
+        <p>Ideal para proyectos analógicos y prototipos.</p>
+        <p class="precio">$15.000</p>
+        <button class="select-btn" data-nombre="Amplificador Operacional TL081" data-precio="15000">Seleccionar</button>
+      </article>
+
+      <article class="producto">
+        <img src="re.jpg" alt="Kit de Resistencias" />
+        <h2>Kit de Resistencias</h2>
+        <p>100 unidades de 1/4W desde 1Ω hasta 1MΩ.</p>
+        <p class="precio">$10.000</p>
+        <button class="select-btn" data-nombre="Kit de Resistencias" data-precio="10000">Seleccionar</button>
+      </article>
+
+      <article class="producto">
+        <img src="CA.jpg" alt="Capacitores Variados" />
+        <h2>Capacitores Variados</h2>
+        <p>Cerámicos y electrolíticos para múltiples aplicaciones.</p>
+        <p class="precio">$12.000</p>
+        <button class="select-btn" data-nombre="Capacitores Variados" data-precio="12000">Seleccionar</button>
+      </article>
+      
+      <article class="producto">
+        <img src="esta.jpg" alt="Estaño" />
+        <h2>Estaño</h2>
+        <p>Estaño en rollo o por metro para soldadura de componentes electrónicos.</p>
+        <p class="precio">$15.000</p>
+        <button class="select-btn" data-nombre="estaño" data-precio="15000">Seleccionar</button>
+      </article>
+      
+      <article class="producto">
+        <img src="unica.jpg" alt="pasta para soldar" />
+        <h2>pasta para soldar</h2>
+        <p>pasta para facilitar proceso de soldadura.</p>
+        <p class="precio">$5.000</p>
+        <button class="select-btn" data-nombre="pasta para soldar" data-precio="5000">Seleccionar</button>
+      </article>
+      
+      <article class="producto">
+        <img src="HC.jpg"  />
+        <h2>Sensor Ultrasónico HC-SR04</h2>
+        <p>Sensor de distancia por ultrasonido con precisión de 2 cm a 400 cm. Ideal para robótica.</p>
+        <p class="precio">$8.000</p>
+        <button class="select-btn" data-nombre="Sensor Ultrasónico HC-SR04" data-precio="8000">Seleccionar</button>
+      </article>
+
+      <article class="producto">
+        <img src="DH.jpg" />
+        <h2>Sensor de Temperatura y Humedad DHT11</h2>
+        <p>Mide temperatura y humedad relativa. Compatible con Arduino y ESP32.</p>
+        <p class="precio">$6.000</p>
+        <button class="select-btn" data-nombre="Sensor DHT11" data-precio="6000">Seleccionar</button>
+      </article>
+
+      <article class="producto">
+        <img src="PIR.jpg" />
+        <h2>Sensor de Movimiento PIR</h2>
+        <p>Detecta movimiento mediante radiación infrarroja. Perfecto para alarmas y automatización.</p>
+        <p class="precio">$10.000</p>
+        <button class="select-btn" data-nombre="Sensor de Movimiento PIR" data-precio="10000">Seleccionar</button>
+      </article>
+
+      <!-- 🔹 SECCIÓN 4: Microcontroladores -->
+      <article class="producto">
+        <img src="nano.jpg"  />
+        <h2>Arduino Nano</h2>
+        <p>Placa microcontroladora compacta basada en el ATmega328P. Ideal para proyectos pequeños.</p>
+        <p class="precio">$38.000</p>
+        <button class="select-btn" data-nombre="Arduino Nano" data-precio="38000">Seleccionar</button>
+      </article>
+
+      <article class="producto">
+        <img src="esp.jpg"  />
+        <h2>ESP32 WiFi + Bluetooth</h2>
+        <p>Potente módulo con WiFi y Bluetooth integrado. Ideal para proyectos IoT.</p>
+        <p class="precio">$45.000</p>
+        <button class="select-btn" data-nombre="ESP32 WiFi + Bluetooth" data-precio="45000">Seleccionar</button>
+      </article>
+
+      <article class="producto">
+        <img src="proto.jpg" />
+        <h2>Protoboard</h2>
+        <p>Ideal para prototipado rápido sin necesidad de soldar (placa de pruebas).</p>
+        <p class="precio">$18.000</p>
+        <button class="select-btn" data-nombre="Protoboard 830 puntos" data-precio="18000">Seleccionar</button>
+      </article>
+           
+    </section>
+
+    <section id="carrito-seccion" class="hidden">
+      <h2>Mi Pedido</h2>
+      <div id="items-carrito">
+        <p>No has seleccionado ningún producto aún.</p>
+      </div>
+      <p>Total Estimado: <span id="total-carrito">$0</span></p>
+      <button id="enviar-pedido-btn" class="hidden">Enviar Pedido por WhatsApp</button>
+      <p class="nota-pedido">Los precios son solo una estimación, el costo final se confirmará al contactarte, recuerda
+        que si no está en el listado el producto que buscas, al contactarte puedes hacer la consulta a nuestra bodega.</p>
+    </section>
+
+    <section id="ofertas-seccion" class="hidden">
+      <h2>Nuestras Ofertas</h2>
+      <p>Aquí encontrarás las mejores ofertas del momento.</p>
+      
+      <article class="producto">
+        <img src="kitarduino.jpg" />
+        <h2>Kit arduino completo</h2>
+        <p>Incluye Arduino UNO, sensores, cables, resistencias, LEDs y más. Ideal para principiantes.</p>
+        <p class="precio">$60.000</p>
+        <button class="select-btn" data-nombre="Kit Arduino" data-precio="60000">Seleccionar</button>
+      </article>
+ </section>      
+
+    <section id="contacto-seccion" class="hidden">
+      <h2>Contáctanos</h2>
+      <p>Envíanos un mensaje o encuéntranos en nuestras redes.</p>
+      <p><strong>Facebook:</strong> Jesus Aroca.</p>
+      <p><strong>Instagram:</strong> @aroca_omar.</p>
+      <p><strong>Email:</strong> omar-ng12@hotmail.com</p>
+      <p><strong>WhatsApp:</strong> +57 3106767128 <strong>(Solo para la comunidad unillanista)</strong></p>
+    </section>
+
+        <section id="servicios-seccion" class="hidden">
+      <h2>Nuestros servicios</h2>
+      <p> <strong>AOELECTRONIX</strong> aun no cuenta con servicios, esperemos pronto poder ayudarte con proyectos de electronica.</p>
+      
+ </section>      
+    
+    <div id="mainDiv" class="hidden">
+        <p>Contador de clics: <span id="clickCount">0</span></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 AOELECTRONIX. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    let carrito = []; // Array para almacenar los productos seleccionados
+
+    // Función para mostrar solo la sección deseada y ocultar las demás
+    function showSection(sectionId) {
+      // Oculta todas las secciones que pueden ser navegables
+      document.querySelectorAll('main section').forEach(section => {
+        section.classList.add('hidden');
+      });
+      document.getElementById('mainDiv').classList.add('hidden'); // Oculta el contador si existe
+
+      // Muestra la sección específica
+      document.getElementById(sectionId).classList.remove('hidden');
+
+      // Actualiza el carrito si se muestra la sección del carrito
+      if (sectionId === 'carrito-seccion') {
+        renderizarCarrito();
+      }
+    }
+
+    // Función para añadir productos al carrito
+    function añadirAlCarrito(nombre, precio) {
+      const productoExistente = carrito.find(item => item.nombre === nombre);
+
+      if (productoExistente) {
+        productoExistente.cantidad++;
+      } else {
+        carrito.push({ nombre, precio, cantidad: 1 });
+      }
+      alert(`${nombre} añadido al pedido.`); // Feedback rápido al usuario
+      renderizarCarrito(); // Actualiza la vista del carrito
+    }
+
+    // Función para renderizar el carrito en la interfaz
+    function renderizarCarrito() {
+      const itemsCarritoDiv = document.getElementById('items-carrito');
+      const totalCarritoSpan = document.getElementById('total-carrito');
+      const enviarPedidoBtn = document.getElementById('enviar-pedido-btn');
+      let total = 0;
+
+      itemsCarritoDiv.innerHTML = ''; // Limpiar el contenido actual del carrito
+
+      if (carrito.length === 0) {
+        itemsCarritoDiv.innerHTML = '<p>No has seleccionado ningún producto aún.</p>';
+        enviarPedidoBtn.classList.add('hidden');
+      } else {
+        carrito.forEach((item, index) => {
+          const itemDiv = document.createElement('div');
+          itemDiv.classList.add('item-carrito');
+          itemDiv.innerHTML = `
+            <span>${item.nombre} x ${item.cantidad}</span>
+            <span>$${(item.precio * item.cantidad).toLocaleString('es-CO')}</span>
+            <button class="quitar-btn" data-index="${index}">Quitar</button>
+          `;
+          itemsCarritoDiv.appendChild(itemDiv);
+          total += item.precio * item.cantidad;
+        });
+        enviarPedidoBtn.classList.remove('hidden');
+      }
+
+      totalCarritoSpan.innerText = `$${total.toLocaleString('es-CO')}`;
+
+      // Añadir event listeners a los botones "Quitar"
+      document.querySelectorAll('.quitar-btn').forEach(button => {
+        button.addEventListener('click', (event) => {
+          const index = parseInt(event.target.dataset.index);
+          quitarDelCarrito(index);
+        });
+      });
+    }
+
+    // Función para quitar productos del carrito
+    function quitarDelCarrito(index) {
+      if (carrito[index].cantidad > 1) {
+        carrito[index].cantidad--;
+      } else {
+        carrito.splice(index, 1); // Eliminar el producto si la cantidad es 1
+      }
+      renderizarCarrito();
+    }
+
+
+    function enviarPedido() {
+      if (carrito.length === 0) {
+        alert('Tu pedido está vacío. Selecciona algunos productos primero.');
+        return;
+      }
+
+      let mensaje = "¡Hola! Me gustaría hacer un pedido de los siguientes componentes:\n\n";
+      carrito.forEach(item => {
+        mensaje += `- ${item.nombre} (Cantidad: ${item.cantidad})\n`;
+      });
+      mensaje += `\nTotal estimado: $${document.getElementById('total-carrito').innerText.replace('Total Estimado: ', '')}\n`;
+      mensaje += "Por favor, contáctame para coordinar la entrega en la universidad.";
+      
+      const numeroWhatsApp = "573106767128"; 
+      const urlWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensaje)}`;
+      
+      window.open(urlWhatsApp, '_blank'); 
+      
+      // Opcional: Limpiar el carrito después de enviar
+      // carrito = [];
+      // renderizarCarrito();
+      // showSection('inicio-seccion'); // Volver al inicio después de enviar
+    }
+
+
+    document.addEventListener('DOMContentLoaded', () => {
+
+      showSection('inicio-seccion'); 
+
+      document.querySelectorAll('.select-btn').forEach(button => {
+        button.addEventListener('click', (event) => {
+          const nombre = event.target.dataset.nombre;
+          const precio = parseFloat(event.target.dataset.precio);
+          añadirAlCarrito(nombre, precio);
+        });
+      });
+
+
+      document.getElementById('enviar-pedido-btn').addEventListener('click', enviarPedido);
+    });
+
+    let clicks = 0;
+    function buttonClicked() {
+      clicks++;
+      document.getElementById('clickCount').innerText = clicks;
+    }
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,305 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.badge {
+    display: inline-block; /* Permite controlar padding y ancho/alto */
+    background-color: #e53935; /* Rojo llamativo para la notificación */
+    color: #ffffff;
+    
+    /* Le da forma de círculo */
+    border-radius: 52%; 
+    padding: 2px 6px; /* Espaciado interno */
+    font-size: 12px;
+    line-height: 1;
+    text-align: center;
+    
+    /* Posicionamiento y tamaño */
+    margin-left: 5px; /* Separa del texto "Mi Carrito" */
+    position: relative;
+    top: -5px; /* Sube la bolita un poco */
+    min-width: 18px; /* Asegura que se vea como círculo incluso con un solo dígito */
+}
+.hidden-badge {
+    display: none !important; /* Fuerza la ocultación, incluso si otros estilos intentan mostrarlo */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgba(255, 255, 255, 0);
+  color: #000000;
+}
+
+body::before {
+  content: "";
+  position: fixed; /* Mantiene el logo fijo mientras haces scroll */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  
+  /* Carga del logo. ¡Asegúrate de que la ruta sea correcta! */
+  background-image: url('logo.png'); 
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover; /* Ajusta la imagen completa sin cortar */
+  
+  /* Efecto de difuminado y transparencia */
+  opacity: 0.41; /* Sutil transparencia (15%) */
+  filter: blur(-2px); /* Grado de desenfoque */
+  
+  /* CRUCIAL: Mueve el logo detrás de todo el contenido */
+  z-index: -1; 
+}
+
+/* Modifica el estilo del header para quitar el centrado forzado del texto, 
+   ya que ahora usaremos Flexbox en el elemento interno. */
+header {
+  background-color: rgb(171, 28, 25);
+  color: #ffffff;
+  padding: 20px;
+  text-align: center; 
+}
+
+/* 1. Usar Flexbox para alinear el logo y el título */
+.header-branding {
+  display: flex;
+  align-items: center; /* Centra verticalmente el logo y el texto */
+  justify-content: center; /* Centra el grupo [Logo + Título] en la cabecera */
+  margin-bottom: 10px; /* Espacio entre el título y la navegación */
+}
+
+/* 2. Estilizar el logo: AJUSTE AQUÍ para que sea similar al tamaño del texto */
+.header-logo {
+  /* Opción A: Usar 'em' para que sea relativo al tamaño de fuente del padre (h1 en este caso) */
+  /* height: 1.2em; */ /* Un poco más grande que la altura de la 'm' */
+
+  /* Opción B (Más común y controlable): Usar un tamaño fijo en píxeles */
+  height: 30px; /* **AJUSTA ESTE VALOR** para que coincida visualmente con la altura de tu texto */
+  width: auto; /* Mantiene la proporción de la imagen */
+  margin-right: 10px; /* Crea un espacio entre el logo y el texto */
+}
+
+/* 3. Ajustar el h1 (opcional, pero ayuda a controlar el tamaño del texto) */
+header h1 {
+  margin: 0; /* Quita el margen por defecto del h1 */
+  font-size: 30px; /* **AJUSTA ESTE VALOR** para definir el tamaño de tu título */
+  /* line-height: 1; */ /* Puede ayudar a que la altura de línea sea más compacta */
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  padding: 30px;
+}
+
+/* Clase para ocultar elementos */
+.hidden {
+  display: none !important; 
+}
+
+/* Estilos de las secciones generales */
+#inicio-seccion,
+#ofertas-seccion,
+#contacto-seccion,
+#servicios-seccion,
+#carrito-seccion { /* También para la sección del carrito */
+  padding: 31px; 
+  text-align: center; 
+  background-color: rgba(220, 132, 132, 0.68); /* Fondo para estas secciones */
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px; /* Espacio entre secciones si se mostraran juntas */
+}
+
+#carrito-seccion h2,
+#inicio-seccion h2 {
+    margin-bottom: 20px;
+    color: rgb(171, 28, 25);
+}
+
+.productos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.producto {
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  width: 280px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 10px;
+  height: 180px; /* Altura fija para las imágenes */
+  object-fit: cover; /* Recorta la imagen si es necesario para cubrir el espacio */
+  margin-bottom: 10px;
+}
+
+.producto h2 {
+  margin: 10px 0;
+  font-size: 20px;
+  color: #7938c4;
+}
+
+.producto p {
+  margin: 5px 0;
+}
+
+.precio {
+  color: #255b4a;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/* Botón general (modificado para "Seleccionar") */
+button {
+  background-color: #7061d2; /* Verde para seleccionar */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #388e3c;
+}
+
+/* Estilos específicos del carrito */
+#items-carrito {
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.item-carrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dashed #eee;
+}
+
+.item-carrito:last-child {
+    border-bottom: none;
+}
+
+.item-carrito span:first-child {
+    font-weight: bold;
+    flex-grow: 1; /* Permite que el nombre ocupe el espacio */
+}
+
+.item-carrito .quitar-btn {
+    background-color: #e53935; /* Rojo para quitar */
+    padding: 5px 10px;
+    font-size: 14px;
+    margin-top: 0; /* Anula el margin-top del botón general */
+    margin-left: 10px;
+}
+
+.item-carrito .quitar-btn:hover {
+    background-color: #c62828;
+}
+
+#total-carrito {
+    font-size: 20px;
+    font-weight: bold;
+    color: #3930b3;
+    margin-top: 15px;
+    display: block; /* Para que ocupe su propia línea */
+}
+
+#enviar-pedido-btn {
+    background-color: #007bff; /* Azul para el botón de enviar */
+    margin-top: 25px;
+    padding: 12px 25px;
+    font-size: 18px;
+}
+
+#enviar-pedido-btn:hover {
+    background-color: #0056b3;
+}
+
+.nota-pedido {
+    font-size: 14px;
+    color: #000000;
+    margin-top: 15px;
+}
+
+/* Contador de clics (oculto por defecto) */
+#mainDiv {
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #e3f2fd;
+  color: #5c35e5;
+  padding: 15px;
+  border: 2px solid #90caf9;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 300px;
+  margin: 20px auto;
+}
+
+footer {
+  background-color: rgb(171, 28, 25);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+/* ===== Mantener footer al fondo de la página ===== */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  background-color: rgb(171, 28, 25);
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+
